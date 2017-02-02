@@ -11,7 +11,7 @@ class Region {
     Int1 overLayersCounts;
     Int[int1] layerMap;
     OverLayer[int1] overLayers;
-    int2 turnTablesCount;
+    Int2 turnTablesCount;
     TurnTable[int2] turnTables;
 }
  
